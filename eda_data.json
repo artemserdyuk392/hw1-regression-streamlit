@@ -1,0 +1,217 @@
+{
+  "rows": 5840,
+  "histogram": [
+    {
+      "from_price": 0,
+      "count": 1452
+    },
+    {
+      "from_price": 250000,
+      "count": 2022
+    },
+    {
+      "from_price": 500000,
+      "count": 1373
+    },
+    {
+      "from_price": 750000,
+      "count": 541
+    },
+    {
+      "from_price": 1000000,
+      "count": 167
+    },
+    {
+      "from_price": 1250000,
+      "count": 67
+    },
+    {
+      "from_price": 1500000,
+      "count": 68
+    },
+    {
+      "from_price": 1750000,
+      "count": 44
+    },
+    {
+      "from_price": 2000000,
+      "count": 22
+    },
+    {
+      "from_price": 2250000,
+      "count": 7
+    },
+    {
+      "from_price": 2500000,
+      "count": 16
+    },
+    {
+      "from_price": 2750000,
+      "count": 11
+    },
+    {
+      "from_price": 3000000,
+      "count": 13
+    },
+    {
+      "from_price": 3250000,
+      "count": 5
+    },
+    {
+      "from_price": 3500000,
+      "count": 3
+    },
+    {
+      "from_price": 3750000,
+      "count": 5
+    },
+    {
+      "from_price": 4000000,
+      "count": 3
+    },
+    {
+      "from_price": 4250000,
+      "count": 0
+    },
+    {
+      "from_price": 4500000,
+      "count": 3
+    },
+    {
+      "from_price": 4750000,
+      "count": 0
+    },
+    {
+      "from_price": 5000000,
+      "count": 3
+    },
+    {
+      "from_price": 5250000,
+      "count": 0
+    },
+    {
+      "from_price": 5500000,
+      "count": 3
+    },
+    {
+      "from_price": 5750000,
+      "count": 5
+    },
+    {
+      "from_price": 6000000,
+      "count": 4
+    },
+    {
+      "from_price": 6250000,
+      "count": 0
+    },
+    {
+      "from_price": 6500000,
+      "count": 1
+    },
+    {
+      "from_price": 6750000,
+      "count": 0
+    },
+    {
+      "from_price": 7000000,
+      "count": 1
+    },
+    {
+      "from_price": 7250000,
+      "count": 0
+    },
+    {
+      "from_price": 7500000,
+      "count": 0
+    },
+    {
+      "from_price": 7750000,
+      "count": 0
+    },
+    {
+      "from_price": 8000000,
+      "count": 0
+    },
+    {
+      "from_price": 8250000,
+      "count": 0
+    },
+    {
+      "from_price": 8500000,
+      "count": 0
+    },
+    {
+      "from_price": 8750000,
+      "count": 0
+    },
+    {
+      "from_price": 9000000,
+      "count": 0
+    },
+    {
+      "from_price": 9250000,
+      "count": 0
+    },
+    {
+      "from_price": 9500000,
+      "count": 0
+    },
+    {
+      "from_price": 9750000,
+      "count": 1
+    }
+  ],
+  "power": [
+    {
+      "from_power": 25,
+      "median_price": 150000.0
+    },
+    {
+      "from_power": 50,
+      "median_price": 300000.0
+    },
+    {
+      "from_power": 75,
+      "median_price": 480000.0
+    },
+    {
+      "from_power": 100,
+      "median_price": 600000.0
+    },
+    {
+      "from_power": 125,
+      "median_price": 725000.0
+    },
+    {
+      "from_power": 150,
+      "median_price": 1525000.0
+    },
+    {
+      "from_power": 175,
+      "median_price": 1812500.0
+    },
+    {
+      "from_power": 200,
+      "median_price": 2225000.0
+    },
+    {
+      "from_power": 225,
+      "median_price": 1925000.0
+    },
+    {
+      "from_power": 250,
+      "median_price": 3500000.0
+    }
+  ],
+  "gearboxes": [
+    {
+      "transmission": "Automatic",
+      "median_price": 850000.0
+    },
+    {
+      "transmission": "Manual",
+      "median_price": 386500.0
+    }
+  ]
+}
